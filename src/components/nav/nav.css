@@ -1,0 +1,28 @@
+.main-content hr{
+  width: 1915px;
+top: 93px;
+border-width: 1px;
+opacity: 1;
+border: 1px solid #FFFFFF;
+}
+
+.main-content{
+  width: 100%;
+ height: 100%;
+}
+
+.main-content h3{
+  width: 262px;
+height: 39px;
+top: 30px;
+left: 32px;
+opacity: 1;
+font-family: Inter;
+font-weight: 400;
+font-style: Regular;
+font-size: 32px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #FFFFFF;
+
+}

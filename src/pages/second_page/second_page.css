@@ -1,0 +1,97 @@
+.personal-container{
+  width: 100%;
+  height: 100%;
+  margin-left: 20px;
+}
+
+.information{
+width: 788px;
+height: 58px;
+top: 128px;
+left: 32px;
+opacity: 1;
+
+}
+
+.information h2{
+  font-family: Inter;
+font-weight:400;
+font-style: Regular;
+font-size: 48px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #FFFFFF;
+
+}
+
+.personal-image{
+  width: 383px;
+height: 383px;
+top: 245px;
+left: 32px;
+opacity: 1;
+border-radius: 20px;
+
+}
+
+.personal-image img{
+  width: 100%;
+  height: 100%;
+  border-radius: 20px;
+}
+
+.personal-id{
+  width: 582;
+height: 58;
+top: 683px;
+left: 54px;
+opacity: 1;
+}
+
+.personal-id h3{
+  font-family: Inter;
+font-weight: 400;
+font-style: Regular;
+font-size: 48px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #FFFFFF;
+
+}
+
+.personal-title{
+  width: 1131;
+height: 58;
+top: 773px;
+left: 54px;
+opacity: 1;
+}
+
+.personal-title h3{
+  color: #FFFFFF;
+  font-family: Inter;
+font-weight: 400;
+font-style: Regular;
+font-size: 48px;
+line-height: 100%;
+letter-spacing: 0%;
+}
+
+.personal-body{
+  width: 1724;
+height: 191;
+top: 863px;
+left: 54px;
+opacity: 1;
+}
+
+.personal-body h3{
+  font-family: Inter;
+font-weight: 400;
+font-style: Regular;
+font-size: 48px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #FFFFFF;
+}
+
